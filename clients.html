@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clients</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <h3>Invoice App</h3>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+      </aside>
+      <div class="content">
+        <section class="form-section">
+          <form id="client-form">
+            <h3>New Client</h3>
+            <div class="input">
+              <input type="text" id="name" placeholder="Client Name" required />
+              <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required
+              />
+            </div>
+              <input type="text" id="company" placeholder="Company" />
+              <textarea id="notes" placeholder="Notes"></textarea>
+            <div>
+              <button type="submit">Add Client</button></div>
+          </form>
+        </section>
+        <section >
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Company</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody class="clients-list"></tbody>
+          </table>
+        </section>
+      </div>
+    </div>
+    <script type="module" src="./js/clients.js"></script>
+  </body>
+</html>

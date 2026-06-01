@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <h3>Invoice App</h3>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+      </aside>
+      <div class="content">
+        <section class="table-section">
+          <form id="invoice-form">
+            <div class="form-container">
+              <div class="row">
+                <div>
+                  <label for="client">Client</label>
+                  <select id="client">
+                    <option>Choose client</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="serviceTitle">Service Title</label>
+                  <input
+                    type="text"
+                    id="serviceTitle"
+                    placeholder="Website Design"
+                  />
+                </div>
+              </div>
+              <div class="row">
+                <div>
+                  <label for="description">Description</label>
+                  <textarea
+                    id="description"
+                    placeholder="Project details..."
+                  ></textarea>
+                </div>
+                <div>
+                  <label for="amount">Amount</label>
+                  <input type="number" id="amount" placeholder="100" />
+                </div>
+              </div>
+
+              <div>
+                <label for="date">Date</label> <input type="date" id="date" />
+              </div>
+
+              <button type="submit">Add Invoice</button>
+            </div>
+          </form>
+        </section>
+
+        <section>
+          <table>
+            <thead>
+              <tr>
+                <th>Client</th>
+                <th>Service</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="invoice-list"></tbody>
+          </table>
+        </section>
+        <section class="invoice-stats">
+          <h3>Total Revenue: <span id="total-revenue">0</span></h3>
+          <h3>Paid: <span id="paid-count">0</span></h3>
+          <h3>Unpaid: <span id="unpaid-count">0</span></h3>
+        </section>
+      </div>
+    </div>
+    <script type="module" src="./js/invoices.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="dashboard">
+      <aside class="sidebar">
+        <h3> Invoice App</h3>
+        <a href="index.html">Dashboard</a>
+        <a href="clients.html">Clients</a>
+        <a href="invoices.html">Invoices</a>
+      </aside>
+      <main>
+        <h1>Dashboard</h1>
+
+        <section class="dashboard-stats">
+          <div class="card">
+            <h3>Total Clients</h3>
+            <p id="total-clients">0</p>
+          </div>
+          <div class="card">
+            <h3>Total Invoices</h3>
+            <p id="total-invoices">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Total Revenue</h3>
+            <p id="total-revenue">0</p>
+          </div>
+          <div class="card">
+            <h3>Paid Invoices</h3>
+            <p id="paid-invoices">0</p>
+          </div>
+
+          <div class="card">
+            <h3>Unpaid Invoices</h3>
+            <p id="unpaid-invoices">0</p>
+          </div>
+        </section>
+
+        <section class="quote-card">
+          <h2>ِDaily Motivation</h2>
+
+          <p id="quote-text"></p>
+
+          <h4 id="quote-author"></h4>
+        </section>
+      </main>
+    </section>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
